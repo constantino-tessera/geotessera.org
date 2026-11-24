@@ -60,7 +60,7 @@ Crops with similar seasonal growth patterns (e.g. winter wheat and winter barley
 
 The model training happens once, but then (unlike a language model) we needed to generate map tiles for every 10m land pixel on Earth (approximately 1.5 trillion pixels/year). The global embeddings for 2024 alone therefore amount to roughly 250TB of storage. But if we can do this once, then we save vast amounts of work for all of the downstream users, since most of the pretraining has already been completed and the use of the map tiles often requires just a CPU (not even a GPU) for simple tasks.
 
-Consider what the pipeline must do for a single tile (a full [walkthrough is available](https://www.tunbury.org/2026/02/25/tessera-pipeline/)): each Sentinel-2 tile covers a 100km2 region at 10m resolution (about 120 million pixels). For every pixel, the pipeline must:
+Consider what the pipeline must do for a single tile (a full [walkthrough is available](https://www.tunbury.org/2026/02/25/teserra-pipeline/)): each Sentinel-2 tile covers a 100km2 region at 10m resolution (about 120 million pixels). For every pixel, the pipeline must:
 
 1. **Assemble** the d-pixel to gather the full annual time series of observations (S1+S2) for that 10m location. These must be co-registered and resampled to the same 10m grid.
 
