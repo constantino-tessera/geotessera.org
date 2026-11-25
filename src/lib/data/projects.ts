@@ -202,6 +202,24 @@ export const projects: Project[] = [
     origin: 'community',
     leadInstitution: 'University of Exeter',
   },
+  {
+    id: 'leon-nature-finance',
+    title: 'LEON: Earth observation for nature finance',
+    subtitle: 'Tessera canopy height maps for deforestation monitoring in a Uganda nature finance pilot',
+    status: 'planned',
+    statusLabel: 'Early stage',
+    region: 'Uganda',
+    tags: ['Nature finance', 'Forest cover', 'Deforestation', 'Canopy height'],
+    description: 'LEON, funded by the European Space Agency, uses Earth observation to support nature finance. In a Uganda pilot linked to debt-for-nature swaps, the team is developing indicators to track forest cover, deforestation and forest conversion to farmland. Tessera canopy height maps provide validation data for the deforestation monitoring tool.',
+    // External collaborators: literal names, not people.ts ids.
+    team: ['Georg Kodl', 'Gerardo Lopez Saldana', 'Nicola Ranger'],
+    hasDetailPage: false,
+    // Literal strings rather than funding.ts / partners.ts ids, so they stay out of Tessera's own lists.
+    fundingSources: ['European Space Agency'],
+    partners: ['London School of Economics', 'NatureFinance'],
+    origin: 'community',
+    leadInstitution: 'Assimila',
+  },
 ];
 
 export function getProjectById(id: string): Project | undefined {
