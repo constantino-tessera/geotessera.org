@@ -213,6 +213,7 @@ export const projects: Project[] = [
     description: 'LEON, funded by the European Space Agency, uses Earth observation to support nature finance. In a Uganda pilot linked to debt-for-nature swaps, the team is developing indicators to track forest cover, deforestation and forest conversion to farmland. Tessera canopy height maps provide validation data for the deforestation monitoring tool.',
     // External collaborators: literal names, not people.ts ids.
     team: ['Georg Kodl', 'Gerardo Lopez Saldana', 'Nicola Ranger'],
+    links: [{ label: 'Visit the project website', url: 'https://www.leon-naturefinance.org/' }],
     hasDetailPage: false,
     // Literal strings rather than funding.ts / partners.ts ids, so they stay out of Tessera's own lists.
     fundingSources: ['European Space Agency'],
