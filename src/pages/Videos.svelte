@@ -3,6 +3,16 @@
 
   const videos = [
     {
+      id: 'cambridge-tech-podcast-239',
+      title: 'Mapping the Earth with Tessera',
+      source: 'Cambridge Tech Podcast, episode 239',
+      date: 'Dec 2026',
+      description: 'Sadiq Jaffer joins Faye Holland and James Parton to discuss Tessera, its open licensing, the compute behind it, and how businesses and researchers are using it for everything from hedgehog habitat mapping to local weather forecasting.',
+      url: 'https://www.youtube.com/watch?v=Z-X4IZxThGk',
+      thumb: '/blog/cambridge-tech-podcast-tessera.jpg',
+      type: 'podcast' as const,
+    },
+    {
       id: 'gtc-berlin-ai-for-science-panel',
       title: 'AI for Science in Action: Using Today\'s Accelerated Discovery and What\u2019s Next',
       source: 'NVIDIA GTC Berlin 2026',
