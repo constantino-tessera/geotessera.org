@@ -402,6 +402,23 @@ export const tesseraEvents: TesseraEvent[] = [
     description: "Anil Madhavapeddy closed out the FP Launchpad kickoff event at IIT Madras with a talk on Tessera, arguing that functional programming has a serious role to play in planetary computing. The talk covered Tessera's Zarr v3 cloud-native storage, the geotessera Python library, the TZE interactive explorer, and the experimental OxCaml inference pipeline, with live demos of downstream applications from ecological monitoring to urban analysis.",
   },
   {
+    id: 'tessera-habitat-workshop-2026',
+    title: 'Tessera habitat mapping workshop',
+    date: '2026-03-23',
+    dateEnd: '2026-03-24',
+    location: 'David Attenborough Building, Cambridge',
+    organiser: 'Centre for Landscape Regeneration (CLR)',
+    links: [
+      { label: 'Workshop report', url: 'https://www.clr.conservation.cam.ac.uk/news/TESSERA-Workshop' },
+      { label: 'Habitat mapping research', url: 'https://ucam-eo.github.io/habitat-mapping' },
+    ],
+    speakers: [
+      { name: 'Barbara Neto-Bradley' },
+      { name: 'Jessica Williams', url: 'https://www.plantsci.cam.ac.uk/people/jessica-williams' },
+    ],
+    description: "The Centre for Landscape Regeneration (CLR) hosted a two-day workshop on habitat monitoring with Tessera, led by Barbara Neto-Bradley and Jessica Williams. Participants included researchers, statutory agency staff and restoration practitioners from Defra, Natural England, NatureScot and other organisations. Case studies covered habitat cover prediction in the Cairngorms, UKHab classification and post-restoration vegetation recovery in Cumbria, tree species detection in Trentino, Italy, and burned-area mapping in Scotland. The group identified the main barriers to satellite-based habitat monitoring and agreed priority actions, including Earth observation-compatible habitat condition indicators and a shared ground-truth data platform. The workshop was supported by a grant from the Endangered Landscapes & Seascapes Programme (ELSP), with additional support from the NERC-funded CLR.",
+  },
+  {
     id: 'ai4good-intro-2026',
     title: 'Introduction to TESSERA',
     date: '2026-01-22',
