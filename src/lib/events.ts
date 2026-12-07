@@ -52,6 +52,23 @@ export interface TesseraEvent {
 export const tesseraEvents: TesseraEvent[] = [
   // --- Add events below, newest first ---
   {
+    id: 'ml4eo-2027',
+    title: 'ML4EO 2027',
+    date: '2027-06-14',
+    dateEnd: '2027-06-16',
+    location: 'University of Exeter',
+    organiser: 'ML4EO',
+    image: '/events/ml4eo-2027-frank-feng.jpg',
+    links: [
+      { label: 'Event page', url: 'https://ml4eo.org/' },
+      { label: 'Workshop details', url: 'https://ml4eo.org/workshops/' },
+    ],
+    speakers: [{ name: 'Zhengpeng (Frank) Feng', url: 'https://www.linkedin.com/in/zhengpeng-feng-2410a132a/' }],
+    talk: 'Introduction to the Tessera Geospatial Foundation Model: Workshop on Earth Intelligence with Embeddings-as-Data',
+    // TODO: add the workshop day, time and room once ML4EO publishes the 2027 programme.
+    description: "Zhengpeng (Frank) Feng leads a hands-on Tessera workshop at Machine Learning for Earth Observation (ML4EO) 2027. It is the second time he has been invited to run a Tessera workshop at the conference, following the June 2026 edition. Participants download Tessera's precomputed global embeddings (annual, 10m resolution) with the GeoTessera Python library and use them directly as analysis-ready data, training lightweight classifiers without deploying or fine-tuning a foundation model. Abstract submission for the conference is open until 8 February 2027.",
+  },
+  {
     id: 'egu-2027',
     title: 'EGU General Assembly 2027',
     date: '2027-04-04',
