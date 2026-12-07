@@ -2,9 +2,12 @@
   import { tesseraEvents } from '@/lib/events';
   import { link, currentRoute } from '@/lib/router';
   import Footer from '@/components/Footer.svelte';
+  import { setPageTitle } from '@/lib/page-title';
 
   let id = $derived($currentRoute.params.id);
   let event = $derived(tesseraEvents.find((e) => e.id === id));
+
+  $effect(() => setPageTitle(`${event ? event.title : 'Event not found'} — Tessera events`));
 
   function formatDate(dateStr: string, dateEndStr?: string): string {
     const fmt = (d: string) =>
@@ -62,7 +65,21 @@
         </figure>
       {/if}
 
-      {#if (event.speakers && event.speakers.length > 0) || event.talk}
+      {#if event.sessions && event.sessions.length > 0}
+        <div class="talk-block">
+          {#each event.sessions as session}
+            <div class="talk-field">
+              <span class="field-label">{session.label}</span>
+              <p class="talk-title">{session.title}</p>
+              {#if session.speakers && session.speakers.length > 0}
+                <p class="talk-speaker">
+                  {#each session.speakers as sp, i}{#if i > 0}{', '}{/if}{#if sp.url}<a href={sp.url} target="_blank" rel="noopener noreferrer">{sp.name}</a>{:else}{sp.name}{/if}{/each}
+                </p>
+              {/if}
+            </div>
+          {/each}
+        </div>
+      {:else if (event.speakers && event.speakers.length > 0) || event.talk}
         <div class="talk-block">
           {#if event.talk}
             <div class="talk-field">
@@ -74,7 +91,7 @@
             <div class="talk-field">
               <span class="field-label">{event.speakers.length > 1 ? 'Speakers' : 'Speaker'}</span>
               <p class="talk-speaker">
-                {#each event.speakers as sp, i}{#if i > 0}, {/if}{#if sp.url}<a href={sp.url} target="_blank" rel="noopener noreferrer">{sp.name}</a>{:else}{sp.name}{/if}{/each}
+                {#each event.speakers as sp, i}{#if i > 0}{', '}{/if}{#if sp.url}<a href={sp.url} target="_blank" rel="noopener noreferrer">{sp.name}</a>{:else}{sp.name}{/if}{/each}
               </p>
             </div>
           {/if}

@@ -2,6 +2,9 @@
   import { tesseraEvents, type TesseraEvent } from '@/lib/events';
   import { link } from '@/lib/router';
   import Footer from '@/components/Footer.svelte';
+  import { setPageTitle } from '@/lib/page-title';
+
+  $effect(() => setPageTitle('Events — Tessera'));
 
   const now = new Date();
   now.setHours(0, 0, 0, 0);
@@ -51,7 +54,8 @@
 
   function isExternal(event: TesseraEvent): boolean {
     const hasSpeakers = event.speakers && event.speakers.length > 0;
-    return !hasSpeakers && !event.talk && !event.description && !event.image;
+    const hasSessions = event.sessions && event.sessions.length > 0;
+    return !hasSpeakers && !hasSessions && !event.talk && !event.description && !event.image;
   }
 </script>
 
