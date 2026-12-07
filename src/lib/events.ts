@@ -58,15 +58,17 @@ export const tesseraEvents: TesseraEvent[] = [
     dateEnd: '2027-06-16',
     location: 'University of Exeter',
     organiser: 'ML4EO',
-    image: '/events/ml4eo-2027-frank-feng.jpg',
     links: [
       { label: 'Event page', url: 'https://ml4eo.org/' },
       { label: 'Workshop details', url: 'https://ml4eo.org/workshops/' },
     ],
-    speakers: [{ name: 'Zhengpeng (Frank) Feng', url: 'https://www.linkedin.com/in/zhengpeng-feng-2410a132a/' }],
-    talk: 'Introduction to the Tessera Geospatial Foundation Model: Workshop on Earth Intelligence with Embeddings-as-Data',
-    // TODO: add the workshop day, time and room once ML4EO publishes the 2027 programme.
-    description: "Zhengpeng (Frank) Feng leads a hands-on Tessera workshop at Machine Learning for Earth Observation (ML4EO) 2027. It is the second time he has been invited to run a Tessera workshop at the conference, following the June 2026 edition. Participants download Tessera's precomputed global embeddings (annual, 10m resolution) with the GeoTessera Python library and use them directly as analysis-ready data, training lightweight classifiers without deploying or fine-tuning a foundation model. Abstract submission for the conference is open until 8 February 2027.",
+    speakers: [
+      { name: 'Srinivasan Keshav', url: 'https://www.cst.cam.ac.uk/people/sk818' },
+      { name: 'Zhengpeng (Frank) Feng', url: 'https://www.linkedin.com/in/zhengpeng-feng-2410a132a/' },
+    ],
+    talk: 'Tessera: Democratising access to Earth Observation (keynote)',
+    // TODO: add keynote and workshop days, times and rooms once ML4EO publishes the 2027 programme.
+    description: "Srinivasan Keshav gives a keynote at Machine Learning for Earth Observation (ML4EO) 2027. Zhengpeng (Frank) Feng also runs a hands-on Tessera workshop, his second at the conference after June 2026. Timings will be added once the programme is published.",
   },
   {
     id: 'egu-2027',
@@ -328,9 +330,12 @@ export const tesseraEvents: TesseraEvent[] = [
       { label: 'Workshop details', url: 'https://ml4eo.org/workshops/' },
       { label: 'Programme', url: 'https://ml4eo.org/programme/' },
     ],
-    speakers: [{ name: 'Zhengpeng (Frank) Feng', url: 'https://www.linkedin.com/in/zhengpeng-feng-2410a132a/' }],
+    speakers: [
+      { name: 'Zhengpeng (Frank) Feng', url: 'https://www.linkedin.com/in/zhengpeng-feng-2410a132a/' },
+      { name: 'Thomas Ratsakatika', url: 'https://ratsakatika.com/' },
+    ],
     talk: 'Introduction to the TESSERA Geospatial Foundation Model: Hands-on Earth Intelligence with Embedding-as-Data',
-    description: "Zhengpeng (Frank) Feng led a hands-on workshop on Tessera as part of Workshop Slot 1 at ML4EO 2026 (Monday 22 June, 9:00am, room PCC 2.6, Peter Chalk Centre). Participants used the GeoTessera Python library to retrieve embeddings for a region of their choice, explored them interactively using the Tessera Embeddings Explorer, and trained a lightweight classifier — all without a GPU or cloud account.",
+    description: "Zhengpeng (Frank) Feng led a hands-on workshop on Tessera as part of Workshop Slot 1 at ML4EO 2026 (Monday 22 June, 9:00am, room PCC 2.6, Peter Chalk Centre). Participants used the GeoTessera Python library to retrieve embeddings for a region of their choice, explored them interactively using the Tessera Embeddings Explorer, and trained a lightweight classifier — all without a GPU or cloud account. PhD researcher Thomas Ratsakatika (Department of Geography, Cambridge) also gave a talk, 'Detecting old-growth forests with geospatial foundation model embeddings and spatial validation', on Tuesday 23 June (2:45pm, Newman Blue Lecture Theatre, Peter Chalk Centre).",
   },
   {
     id: 'cng-london-2026',
