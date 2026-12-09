@@ -64,7 +64,7 @@ export const siteConfig = {
   docs: 'https://geotessera.readthedocs.io/',
   map: {
     catalogUrl: 'https://dl2.geotessera.org/zarr/v1/catalog.json',
-    globalPreviewUrl: 'https://dl2.geotessera.org/zarr/v1/2025.zarr/global_rgb',
+    globalPreviewUrl: 'https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/tessera/tessera/zarr/v1.1-dclimate/global_rgb',
     initialCenter: [0.1218, 52.2053] as [number, number],
     initialZoom: 12,
     cambridgeCenter: [0.1218, 52.2053] as [number, number],
