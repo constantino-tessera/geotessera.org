@@ -3,6 +3,16 @@
 
   const videos = [
     {
+      id: 'ai-for-science-summit-2026',
+      title: 'Fingerprinting the World with the Tessera Foundation model',
+      source: 'AI for Science Summit 2026',
+      date: 'Nov 2026',
+      description: 'Sadiq Jaffer\'s talk at the AI for Science Summit at Churchill College, Cambridge (starts at 35:28). He covers how Tessera produces 10 m embeddings that reduce the labelled data needed for mapping, with live examples including crop map checking and finding similar land across the UK.',
+      url: 'https://youtu.be/pD8ekDBNNU8?t=2128',
+      thumb: 'https://i.ytimg.com/vi/pD8ekDBNNU8/mqdefault.jpg',
+      type: 'talk' as const,
+    },
+    {
       id: 'cambridge-tech-podcast-239',
       title: 'Mapping the Earth with Tessera',
       source: 'Cambridge Tech Podcast, episode 239',

@@ -118,6 +118,7 @@ export const tesseraEvents: TesseraEvent[] = [
     links: [
       { label: 'Event page', url: 'https://science.ai.cam.ac.uk/events/ai-for-science-summit-2026' },
       { label: 'Programme (PDF)', url: 'https://science.ai.cam.ac.uk/assets/uploads/ai-for-science-summit-programme-2026.pdf' },
+      { label: 'Watch video', url: 'https://youtu.be/pD8ekDBNNU8?t=2128' },
     ],
     speakers: [{ name: 'Sadiq Jaffer', url: 'https://www.cst.cam.ac.uk/people/sj514' }],
     talk: 'Fingerprinting the World with the Tessera Foundation model',
