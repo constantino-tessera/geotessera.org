@@ -110,6 +110,20 @@ export const tesseraEvents: TesseraEvent[] = [
     description: "Tessera research affiliate Kyle Gao (Aalto University) convenes session ESSI1.2 at the EGU General Assembly 2027, co-convened by Madeline Lisaius (former Cambridge PhD student), Jingtao Li (Cambridge), Nikolaos Ioannis Bountos and Rahul Ramachandran. The session invites work on new geospatial foundation models, pre-training, datasets and benchmarks, multisensor learning, evaluation and transferability, embeddings and real-world applications. The abstract deadline is 12 January 2027 (13:00 CET). Chairs and keynote speakers include colleagues from the Cambridge Energy and Environment Group, ESA Phi-lab and Ai2, representing Tessera, TerraMind, THOR and OlmoEarth.",
   },
   {
+    id: 'ilr-bonn-seminar-2026',
+    title: 'ILR Research Seminar, University of Bonn',
+    date: '2026-12-18',
+    location: 'Lecture Room VIII, Meckenheimer Allee 172, Bonn, and online',
+    organiser: 'Institute for Food and Resource Economics (ILR), University of Bonn',
+    links: [
+      { label: 'Event page', url: 'https://www.ilr1.uni-bonn.de/en/stud/research-seminars' },
+      { label: 'Register (Zoom)', url: 'https://uni-bonn.zoom.us/meeting/register/BB5TYOU_RE2avuSFjzgOng#/registration' },
+    ],
+    speakers: [{ name: 'Zhengpeng (Frank) Feng', url: 'https://www.linkedin.com/in/zhengpeng-feng-2410a132a/' }],
+    talk: 'Tessera - an open-source geospatial foundation model that learns global Earth embeddings from satellite image time series',
+    description: "Zhengpeng (Frank) Feng gives a guest lecture in the University of Bonn's ILR Research Seminar series, hosted by Marc Ru\u00DFwurm as part of the Geospatial Representation Learning course. The talk covers Tessera v2 and what users will be able to do with the new embeddings, which are currently being generated, along with a preview of the team's current work. It runs 10:15\u201311:15 CET (9:15\u201310:15 GMT) in person and on Zoom, and is open to the wider remote sensing and GeoAI community. Registration is free.",
+  },
+  {
     id: 'ai-for-science-summit-2026',
     title: 'AI for Science Summit 2026',
     date: '2026-11-24',
