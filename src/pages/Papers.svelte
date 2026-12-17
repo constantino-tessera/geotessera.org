@@ -49,6 +49,18 @@
       featured: true,
     },
     {
+      id: 'hpc-lessons',
+      title: 'Operational HPC lessons learnt training the Tessera geospatial foundation model series',
+      authors: 'Zhengpeng Feng, Mark T. Elvers, Sadiq Jaffer, Michael W. Dales, Malcolm Scott, Pedro Sousa, Will Tebbutt, Richard E. Turner, David A. Coomes, Srinivasan Keshav, Anil Madhavapeddy',
+      venue: 'arXiv preprint',
+      date: 'Dec 2026',
+      description: 'A practical report on training and publishing the Tessera models without a dedicated cluster, using successive allocations across Intel, AMD and NVIDIA GPUs. It sets out the workload (about 6,200 GPU-hours to train v1, about 2 H100 GPU-years for one global year of v2 inference, and a 1.7 PB embedding product per model) and what worked and failed on each platform. The authors make eight recommendations for research-computing providers, including tested software containers, routable networking for data ingest, multi-day reservations for large checkpointed runs, durable storage with a route to public hosting, job-level energy reporting, and facility-specific coding-agent skills.',
+      url: 'https://arxiv.org/abs/2612.17421',
+      doi: '10.48550/arXiv.2612.17421',
+      icon: 'M5 5h10v10H5zM8 8h4v4H8zM8 2v3M12 2v3M8 15v3M12 15v3M2 8h3M2 12h3M15 8h3M15 12h3',
+      tag: 'foundation model',
+    },
+    {
       id: 'e2forecast',
       title: 'Forecasting Earth Surface Change in Embedding Space',
       authors: 'Jingtao Li, Sadiq Jaffer, Anil Madhavapeddy, Pedro Sousa, Anthony Ortiz, Kyle Gao, Zhengpeng Feng, Yanfei Zhong, Kevin White, Srinivasan Keshav',
