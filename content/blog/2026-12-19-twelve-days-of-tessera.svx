@@ -1,0 +1,196 @@
+---
+title: "The 12 Days of Tessera"
+date: 2026-12-19
+tags: [research, news]
+author: "Constantino Panagopulos"
+description: "Researchers at the University of Cambridge Department of Computer Science and Technology working on the geospatial AI model Tessera have made remarkable research advances in 2026, including in food security, forest conservation, weather forecasting and (of course) hedgehog monitoring."
+---
+
+<script>
+  import ImageZoom from '../../src/components/ImageZoom.svelte';
+</script>
+
+<figure class="cover-image">
+  <img src="/blog/twelve-days-river-cam-winter.webp" alt="A stone bridge over the still River Cam on a winter morning, with bare trees and a willow reflected in the water" />
+  <figcaption>A winter morning on the River Cam, Cambridge. Photo: <a href="https://unsplash.com/photos/tksZ63gxwZw">Adil Sattarov/Unsplash</a></figcaption>
+</figure>
+
+<p class="standfirst">Researchers at the University of Cambridge <a href="https://www.cst.cam.ac.uk/">Department of Computer Science and Technology</a> working on the <a href="https://geotessera.org/">geospatial AI model Tessera</a> have made remarkable research advances in 2026, including in food security, forest conservation, weather forecasting and (of course) hedgehog monitoring.</p>
+
+Here's a cool dozen to explore during the winter break.
+
+## 1. Hedgehog habitats from space
+
+<figure class="wide">
+  <ImageZoom src="/blog/hedgehogs-cover.jpg" alt="A hedgehog walking through grass among green leaves" />
+  <figcaption>A hedgehog in undergrowth. Photo: <a href="https://unsplash.com/photos/a-hedgehog-walking-through-a-lush-green-forest-cCDkGZOobRY">Rainer Bleek/Unsplash</a></figcaption>
+</figure>
+
+The hedgehogs are hibernating now but back in May, "digi-hogs" made headlines when [the BBC covered](https://www.bbc.co.uk/news/articles/c202g60qrlpo) a Cambridge-led effort to protect hedgehog habitats using AI. Researchers trained a model on Tessera embeddings to map brambles, the little critter's favoured hideout. Working with the [Cambridge Conservation Initiative](https://www.cambridgeconservation.org/) to connect the habitat maps with data from GPS-tagged hedgehogs, researchers are working to better understand hedgehog habits, movements, and environmental factors behind their decline. Read more about the digi-hogs [here](https://geotessera.org/news/2026-05-19-tessera-hedgehogs_1).
+
+## 2. Season's Greetings from Lapland!
+
+<figure class="wide">
+  <ImageZoom src="/blog/twelve-days-rovaniemi-postcard.webp" alt="A Tessera Postcard of Rovaniemi in Lapland, Finland, in vivid reds, pinks, yellows and pale green, with two rivers meeting near the centre" />
+  <figcaption>A Tessera Postcard of Rovaniemi, Lapland. Credit: Tessera/University of Cambridge.</figcaption>
+</figure>
+
+The original Winter Wonderland, as you've never seen it before! Created by the [Tessera Postcard generator](https://geotessera.org/blog/2026-08-07-tessera-postcards/), the image shows Rovaniemi, the capital of Lapland in Finland, and Santa's official hometown. Tessera's embeddings encode a year's worth of satellite images into a sequence of 128 numbers for every point on Earth. The generator selects three of those numbers and renders them as visible colours. You can make your own Tessera Postcard for any 10 km × 6 km patch of land on Earth. Head over to the [Tessera Postcard generator](https://tee.cl.cam.ac.uk/postcard.html) now.
+
+## 3. The ultimate Christmas tree finder?
+
+<figure class="narrow">
+  <ImageZoom src="/blog/twelve-days-norway-spruce.webp" alt="The dense green crown of a tall Norway spruce against a pale sky" />
+  <figcaption>A Norway spruce in Parco Alto Milanese, Italy. Photo: <a href="https://commons.wikimedia.org/wiki/File:Norway_Spruce_in_Parco_Alto_Milanese,_2nd_May_2015.jpg">Dira0101</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons (cropped).</figcaption>
+</figure>
+
+The Norway spruce is arguably the iconic Christmas tree and is the tree adorning London's Trafalgar Square. It's also by far the most common conifer growing in Italy's Trentino, according to Cambridge-led research that used Tessera embeddings to map tree species in the Alpine region. The research, of course, has far wider implications than sourcing Europe's festive decorations. Mapping tree species with Tessera provides a cost-effective source of information about forest health, over-exploitation, climate change impacts and signs of deforestation. The paper's lead author [James Ball](https://patball1.github.io), a postdoctoral researcher at Cambridge's [Conservation Research Institute](https://www.conservation.cam.ac.uk/), is using the findings to develop a definitive map of every tree in Latin America. Read more about [the Trentino research](https://geotessera.org/news/2026-07-29-trentino-tree-species).
+
+## 4. Forests and mires of the far north
+
+<figure class="wide">
+  <ImageZoom src="/blog/tessera-eval-finnish-forest-mire-cover.png" alt="A false-colour classification map of forest and mire types near Kemi, northern Finland: green mineral soil and light blue pine mire dominate the west, with a band of purple treeless mire across the east" />
+  <figcaption>Tessera-eval's predicted site types across the study area near Kemi, northern Finland. Credit: Tessera/University of Cambridge.</figcaption>
+</figure>
+
+Still on the subject of conifer forests, Tessera research associate [Silja Sormunen](https://geotessera.org/blog/2026-07-11-new-faces-silja-sormunen) used a region of northern Finland as the basis for a Tessera demonstration she blogged about in September. Silja developed a command-line tool for using the Python library [tessera-eval](https://github.com/ucam-eo/tessera-eval), which allows users to quickly train a model on Tessera embeddings. In the demonstration, Silja uses the tool and library to classify types of forest and peatland in northern Finland. Check out the [full demonstration here](https://geotessera.org/blog/2026-09-29-tessera-eval-finnish-forest-mire/).
+
+## 5. What does winter mean for Senegal's smallholder farms?
+
+<figure class="wide">
+  <ImageZoom src="/blog/senegal-wfp-rice-transplanting.jpg" alt="Aerial view of farmers transplanting rice seedlings in a flooded field" />
+  <figcaption>An aerial photo of smallholder farmers transplanting rice in Senegal's Saint-Louis region in 2024. Credit: &copy; WFP/Richard Mbouet</figcaption>
+</figure>
+
+While a wet and grey cold front settles over the UK, Senegal is at the height of its dry season, with steady warm sunshine expected until at least May 2027. For Senegal's smallholder farmers, the dry season means fewer crops, stored livestock feed, and preparations for the following summer's rains. With much of the country's food grown on these rain-dependent farms, the population is particularly vulnerable to climate shocks. In September, Cambridge-led research demonstrated how Tessera embeddings can be used to map crops across Senegal's groundnut basin, opening the door to powerful and cost-effective agricultural monitoring tools for Senegal and other countries in the Global South. Led by Tessera's first PhD student [Madeline Lisaius](https://mlisaius.github.io/), now a research scientist at Google DeepMind, the research was published in the journal [*Environmental Research: Food Systems*](https://doi.org/10.1088/2976-601X/aea0b8). Read more [about the research](https://geotessera.org/news/2026-09-29-senegal-smallholder-crops).
+
+## 6. Tessera takes the global stage
+
+<figure class="wide">
+  <ImageZoom src="/blog/twelve-days-cambridge-perspective.webp" alt="A perspective view of Tessera embeddings over a landscape, rendered as a patchwork of purple, pink and green fields" />
+  <figcaption>Tessera embeddings over Cambridge, UK, in a perspective view. Credit: Tessera/University of Cambridge.</figcaption>
+</figure>
+
+No Tessera Wrapped list would be complete without mention of the project's founding paper, which was presented on 6 June 2026 at the [IEEE/CVF Conference on Computer Vision and Pattern Recognition](https://cvpr.thecvf.com/) in Denver, Colorado. The conference paper was Tessera's first large audience announcement and was given [an extra boost from the European Space Agency](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/tessera-ai-model-offers-accessible-way-to-view-earth). Tessera, which is trained on Earth observation data from ESA's Copernicus Sentinel-1 and Sentinel-2 satellites, represents an "exciting step in the development and use of AI in Earth observation," according to ESA mission manager Nuno Miranda. Read our coverage of Tessera's first [peer-reviewed paper here](https://geotessera.org/news/2026-06-04-cvpr-earth-intelligence).
+
+## 7. Will there be frost on Christmas morning?
+
+<figure class="wide">
+  <ImageZoom src="/blog/twelve-days-norway-wind-downscaling.webp" alt="Three maps of wind speed over southern Norway side by side, the right-hand map showing the most fine-grained local detail" />
+  <figcaption>Wind speed over southern Norway from ERA5 bilinear interpolation (left), and from a ConvCNP model without (centre) and with (right) Tessera embeddings. Credit: Tessera/University of Cambridge.</figcaption>
+</figure>
+
+If you're in the UK, you probably won't see a white Christmas this year, but what are the chances of seeing frost on the ground where you live on Christmas morning? Local weather forecasts could one day get a boost from Tessera embeddings, which capture characteristics about the local landscape that current methods miss. The findings are still in review but in an August preprint, first-year PhD student Pedro Sousa showed that Tessera embeddings can improve predictions for temperature by 11.5% and wind speed by 6.2%. The gains were highest in regions with the fewest weather stations, so if you live out in the sticks, Tessera could one day be making the call on whether you'll be seeing a white Christmas. The research is a collaboration with the University's [Department of Engineering](https://www.eng.cam.ac.uk/). Read [Anil Madhavapeddy's explainer here](https://anil.recoil.org/notes/weather-downscaling-tessera), or find the paper on our [papers page](https://geotessera.org/papers).
+
+## 8. Earth Wrapped
+
+<figure class="wide">
+  <ImageZoom src="/blog/twelve-days-global-embeddings.webp" alt="A world map with every land area rendered in bright, shifting colours from Tessera's global embeddings, against a dark blue ocean" />
+  <figcaption>Tessera's global embeddings, viewed in the Tessera Embeddings Explorer. Credit: Tessera/University of Cambridge.</figcaption>
+</figure>
+
+Chances are you've seen plenty of retailers offering gift-wrapping services this holiday season. But what about wrapping up the whole planet? In October, thanks to support from collaborators, the Tessera team released global embeddings covering every 10-metre patch of Earth's land surface for each year from 2017 to 2025. That's nine years of Sentinel-1 and Sentinel-2 imagery, processed and condensed into 128 numbers per pixel, and available to stream from the cloud. Read more about the [global release here](https://geotessera.org/blog/2026-10-05-geotessera-0-11/).
+
+But wait, what's this? There's one more gift to unwrap this week! The paper describing Tessera v2, the next generation of the model, was accepted at the [International Conference on Learning Representations](https://iclr.cc/) (ICLR) and is now set to be presented in San Francisco in April 2027. Meanwhile, Santa's elves (courtesy of dClimate) have been busily working away, and if all goes to plan, the full set of v2 global embeddings will be complete by Christmas morning. Check out the Tessera v2 preprint on [our papers page](https://geotessera.org/papers). For the v2 global embeddings, [watch this space](https://github.com/ucam-eo/tessera).
+
+## 9. Inside Tessera's workshop
+
+<figure class="wide">
+  <ImageZoom src="/blog/emb_visualization_7_subfig.png" alt="A false-colour Tessera embedding visualisation of a landscape, showing fields, roads, rivers and settlements rendered in vivid reds, purples, greens and pinks" />
+  <figcaption>A Tessera embedding of a crop field near Vienna, part of a dataset used to evaluate the model. Credit: Tessera/University of Cambridge.</figcaption>
+</figure>
+
+Every festive delivery depends on a well-equipped workshop. Generating Tessera's embeddings requires a great deal of computing power, and a substantial portion of that was done on Vultr cloud infrastructure using AMD Instinct MI325X GPUs. The collaboration was announced in July at AMD's Advancing AI Day. This support and that of other computational collaborators is essential to keeping Tessera's embeddings and code freely available. Read more about some of the [collaborations powering Tessera](https://geotessera.org/news/2026-07-22-vultr-amd-partnership).
+
+## 10. From Cambridge to Wuhan
+
+<figure class="narrow">
+  <ImageZoom src="/blog/wuhan-lead.webp" alt="Srinivasan Keshav and Frank Feng in white protective suits, hairnets and overshoes in a large clean room at Wuhan University" />
+  <figcaption>Keshav (left) and Frank Feng suited up in Wuhan University's satellite and sensor manufacturing facility. Credit: Zhengpeng Feng</figcaption>
+</figure>
+
+In September, PhD student Frank Feng took a trip home for the holidays. While he was there, he also visited [Wuhan University](https://en.whu.edu.cn/), ranked first in the world for remote sensing, with his supervisor [Professor Srinivasan Keshav](https://svr-sk818-web.cl.cam.ac.uk/keshav/). The visit followed Frank's earlier presentation of Tessera to [Professor Gong Jianya](https://luojianet.whu.edu.cn/info/1501/1641.htm), one of China's leading remote sensing scientists. The pair toured the university's satellite control station and manufacturing facilities, and discussed a collaboration that could take Tessera's embeddings from 10-metre to 2-metre resolution. Read Frank's [first-hand account here](https://geotessera.org/blog/2026-10-23-cambridge-to-wuhan).
+
+## 11. Here's to an open future
+
+<figure class="wide">
+  <ImageZoom src="/blog/twelve-days-openuk-awards.webp" alt="Five people in evening wear on a small stage in front of an OpenUK Awards 2026 banner, four of them holding glass trophies" />
+  <figcaption>OpenUK CEO Amanda Brock (far left) with winners at the 7th OpenUK Awards, held at the House of Commons on 5 November. University of Cambridge Professor Anil Madhavapeddy, who accepted the software award on behalf of Tessera, is second from right. Credit: OpenUK.</figcaption>
+</figure>
+
+An early present arrived in November, when Tessera was named joint winner of the best software category at the [OpenUK Awards](https://openuk.uk/awards/), which recognise open technology in the UK. The award caps a year in which Tessera embeddings reached a global audience at CVPR and are now finding use by hundreds of researchers worldwide. Read more [about the award here](https://geotessera.org/news/2026-11-12-openuk-awards-joint-best-software).
+
+## 12. Tracking deforestation in Uganda
+
+<figure class="narrow">
+  <ImageZoom src="/blog/twelve-days-bugoma-canopy-2024.webp" alt="A pale green map with darker green patches showing the extent of forest around Bugoma Forest in Uganda" />
+  <figcaption>Forest canopy around Uganda's Bugoma Forest in 2024, mapped from Tessera embeddings for the LEON project. Credit: Georg Kodl/Assimila.</figcaption>
+</figure>
+
+Not every forest story this season is about Christmas trees. Uganda's forests have more than halved since 1990, and the country has pledged to end deforestation by 2030. To give lenders an independent view of whether forest conservation pledges are being kept, Assimila is developing a deforestation tracking tool for [LEON](https://www.leon-naturefinance.org/) (Leveraging Earth Observation for Nature finance), a European Space Agency-funded project. Lead developer Georg Kodl trained a model on Tessera embeddings to map forest canopy height, providing a cross-check on the tracker's results. The tool is expected to be openly available in early 2027. Read more on our [project page](https://geotessera.org/projects/leon-nature-finance).
+
+## More chairs around the table
+
+And finally, welcome to everyone who joined us this year. The Tessera development team grew to include research associates [Silja Sormunen](https://geotessera.org/blog/2026-07-11-new-faces-silja-sormunen), whose background spans psychology, medicine, physics and network science, and [Jingtao Li](https://geotessera.org/blog/2026-07-11-new-faces-jingtao-li), who works on anomaly detection and foundation model techniques for remote sensing. [Aneesh Naik](https://www.aneeshnaik.com/), a postdoctoral researcher, and [Jayden Engert](https://www.plantsci.cam.ac.uk/people/jayden-engert), a research associate, both at the Department of Plant Sciences, also joined in 2026. The team's numbers are rounded out with a host of new academic visitors and associates including [Kyle Gao](https://geotessera.org/blog/2026-07-21-new-faces-kyle-gao), Lei Lei, Lars Schuster and Yujie Zan.
+
+We also welcomed many new users to our [Zulip community](https://eeg.zulipchat.com) and to our wider user base. You are far too many to mention individually but we welcome you all. Here's to a productive 2027!
+
+<figure class="wide">
+  <ImageZoom src="/blog/twelve-days-eeg-christmas-dinner.webp" alt="About 30 members of the Energy and Environment Group gathered on and at the foot of a staircase at their Christmas dinner" />
+  <figcaption>The Tessera team and colleagues from the Energy and Environment Group at their 2026 Christmas dinner. Merry Christmas and a happy new year from all of us! Credit: Tessera/University of Cambridge.</figcaption>
+</figure>
+
+*For more information contact [Constantino Panagopulos](mailto:cp918@cam.ac.uk), Tessera communications, Department of Computer Science and Technology, +44 (0)7356 104 073.*
+
+<style>
+  figure {
+    margin: 0;
+  }
+
+  .cover-image {
+    margin: 0 0 2rem 0;
+    width: 100%;
+  }
+
+  .cover-image img {
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;
+  }
+
+  .standfirst {
+    font-size: 17px;
+    line-height: 1.7;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+  }
+
+  .wide {
+    margin: 1.25rem 0 1.5rem;
+  }
+
+  .narrow {
+    max-width: 480px;
+    margin: 1.25rem auto 1.5rem;
+  }
+
+  figure :global(.zoom-trigger img) {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+  }
+
+  figcaption {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 6px;
+    line-height: 1.5;
+    font-style: italic;
+  }
+</style>
